@@ -18,3 +18,10 @@ Technically, content_script will contain two listeners: one to receive messages 
 This is where we do the main processes. Here we will call the EXE application, and here is where we read the clipboard. after that, we will send the data back to content_script, which will parse it and send it back to web pages.
 
 Technically, this will have a listener to receive messages from content_script. Once received, it calls the EXE application asynchronously, and will wait until the EXE finish his task (Read Emirates ID, and put it in clipboard). Once finished, an event will be fired, to read the clipboard and send it to content_script to parse it and push it to the web page.
+
+# How to register the extension?
+1. Open chrome and type `chrome://extensions/`
+1. press on `Load unpacked`
+1. select the extension folder
+1. chrome will load the extension and give it an id.
+> You need the extension id later to allow it to call an exe.
