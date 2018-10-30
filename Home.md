@@ -1,5 +1,5 @@
-# How to read emirates ID data from web application, using JavaScript, Chrome extension, and desktop application?
-![](https://www.dropbox.com/s/q2pty0rb7ba3mm3/EIDFlow.jpg?dl=0)
+# How to read Emirates ID data from web application, using JavaScript, Chrome extension, and desktop application?
+![](https://www.edcad.ae/Files/EIDFlow.jpg)
 So, as you see in the picture:
 1. Your web page will raise an event on a button click. 
 1. This event will be captured by the chrome extension, specifically by the content_script page. 
