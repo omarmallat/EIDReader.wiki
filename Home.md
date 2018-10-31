@@ -1,8 +1,7 @@
 # How to read Emirates ID data from web application, using JavaScript, Chrome extension, and desktop application?
 ![](https://www.edcad.ae/Files/EIDFlow.jpg)
 So, as you see in the picture:
-1. user click on the button in the web page
-1. button will raise an event
+1. user click on the button in the web page that raises an event
 1. content_script will listen to this event and send message to background process
 1. background process will receive the message and ask chrome to run ae.eid.chrome
 1. chrome will identify the application, and open ae.eid.chrome.json
